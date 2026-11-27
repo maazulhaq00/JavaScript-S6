@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="web">
+
+    <label for="">
+        Enter percentage:
+        <input type="number" id="percent" min="0" max="100">
+    </label>
+    <button onclick="calculateGrade()">Find Grade</button>
+    <p id="grade"></p>
+
+    <script>
+        function calculateGrade() {
+
+            let percent = +document.getElementById("percent").value
+            let grade = ""
+
+            if (percent >= 85) {
+                grade = "A-one"
+            }
+            else if (percent >= 80) {
+                grade = "A"
+
+            }
+            else if (percent >= 70) {
+                grade = "B"
+
+            }
+            else if (percent >= 60) {
+                grade = "C"
+
+            }
+            else if (percent >= 50) {
+                grade = "D"
+
+            }
+            else if (percent >= 40) {
+                grade = "E"
+
+            }
+            else {
+                grade = "Fail"
+            }
+
+            document.getElementById("grade").innerHTML = `Your grade is ${grade}.`
+
+            // >= 85 "A-one" 
+            // >= 80 "A" 
+            // >= 70 "B" 
+            // >= 60 "C" 
+            // >= 50 "D" 
+            // >= 40 "E" 
+            // < 40 "Fail" 
+
+
+        }
+
+    </script>
+
+</body>
+
+</html>

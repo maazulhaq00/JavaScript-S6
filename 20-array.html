@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Learning Array</h3>
+
+    <p id="students"></p>
+
+    <script>
+        // var student1 = "Ayesha"
+        // var student2 = "Areesha"
+        // var student3 = "Hazrat Ali"        
+
+        var studentsArr = ["Ayesha", "Areesha", "Hazrat Ali"];
+
+        //                  0      ,  1       ,  2  
+
+        console.log(studentsArr);
+        console.log(studentsArr[1]); // access
+        console.log(studentsArr.length); // length
+
+        studentsArr[3] = "Suhana"; // add
+        console.log(studentsArr);
+
+        studentsArr[0] = "Labiba"; // update
+        console.log(studentsArr);
+
+        document.getElementById("students").innerHTML = studentsArr
+
+        // access first item
+        console.log(studentsArr[0])
+
+        // access last item
+        console.log(studentsArr[studentsArr.length - 1])
+
+        console.log(studentsArr.toString())
+
+        studentsArr.push("Abeer")
+        console.log(studentsArr);
+        console.log(studentsArr.length);
+
+        let popedItem = studentsArr.pop()
+
+        console.log(popedItem)
+        console.log(studentsArr)
+
+        let studentArr2 = ["Ebrahim", "Muzammil", "Alishba", "Khadija"]
+
+        let studentArr3 = studentsArr.concat(studentArr2)
+
+        console.log(studentArr2)
+        console.log(studentArr3)
+        console.log(studentArr3.slice(2, 5))
+
+        console.log(studentArr3.reverse())
+        console.log(studentArr3.sort())
+
+        studentArr2.splice(2, 1)
+        console.log(studentArr2)
+
+        studentArr2.splice(2, 0, "Hasnain", "Ahnaf")
+        console.log(studentArr2)
+
+
+
+    </script>
+</body>
+
+</html>

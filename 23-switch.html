@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label> Num 1
+        <input type="number" id="num1">
+    </label> <br>
+    <label> Num 2
+        <input type="number" id="num2">
+    </label> <br>
+    <label> Operator
+        <select id="operator">
+            <option value="+">Addition</option>
+            <option value="-">Subtraction</option>
+            <option value="x">Multiply</option>
+        </select>
+    </label> <br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+        function calculate() {
+            let num1 = +document.getElementById("num1").value
+            let num2 = +document.getElementById("num2").value
+            let operator = document.getElementById("operator").value
+
+            let result = 0
+
+            switch(operator){
+                case '+':
+                    result = num1 + num2;
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    break;
+                case 'x':
+                    result = num1 * num2;
+                    break;
+                default:
+                    result = "invalid operator"
+            }
+
+            document.getElementById("result").innerHTML = `${num1} ${operator} ${num2} = ${result}`
+
+        }
+    </script>
+</body>
+
+</html>
